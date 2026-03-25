@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wyns | About Me</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    .glass {
+      backdrop-filter: blur(12px);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .glow {
+      text-shadow: 0 0 10px rgba(56, 189, 248, 0.8);
+    }
+  </style>
+</head>
+
+<body class="text-white font-sans bg-black">
+
+  <nav class="fixed w-full z-50 glass">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-xl font-bold glow">Wyns.exe</h1>
+
+      <ul class="flex space-x-6 text-sm">
+        <li><a href="#home" class="hover:text-cyan-400">Home</a></li>
+        <li><a href="#about" class="hover:text-cyan-400">About</a></li>
+        <li><a href="#hobbies" class="hover:text-cyan-400">Hobbies</a></li>
+        <li><a href="#goals" class="hover:text-cyan-400">Goals</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section id="home"
+    class="relative min-h-screen flex items-center justify-center text-center bg-cover bg-center"
+    style="background-image: url('https://i.pinimg.com/1200x/58/23/9f/58239fff40e018895b83d978eeac0829.jpg');">
+
+    <div class="absolute inset-0 bg-black bg-opacity-70"></div>
+
+    <div class="relative z-10">
+      <h2 class="text-5xl font-bold glow mb-4">Hey there, I'm Wyns.</h2>
+      <p class="text-gray-300 max-w-xl mx-auto">
+        A student who loves games, creativity, and exploring new ideas. I made this website inspired by the game "Wuthering Waves".
+      </p>
+    </div>
+
+  </section>
+
+  <section id="about"
+    class="relative py-20 px-6 bg-cover bg-center"
+    style="background-image: url('https://i.pinimg.com/1200x/89/a8/12/89a812fe246ffafd8fc0ee8c88512470.jpg');">
+
+    <div class="absolute inset-0 bg-black bg-opacity-80"></div>
+
+    <div class="relative z-10 max-w-4xl mx-auto glass p-8 rounded-2xl">
+      <h2 class="text-3xl font-semibold mb-6 text-cyan-400 glow">About Me</h2>
+      <p class="text-gray-300 leading-relaxed">
+        I explore different worlds through games and stories. I enjoy creativity,
+        technology, and building things that reflect my ideas. Every step forward
+        is progress toward something greater. I’m always looking for new experiences and ways to grow, both personally and creatively, but still just your average joe that likes to go with the flow. I’m all about enjoying the journey and seeing where it takes me.
+      </p>
+    </div>
+
+  </section>
+
+  <section id="hobbies"
+    class="relative py-20 px-6 bg-cover bg-center"
+    style="background-image: url('https://i.pinimg.com/1200x/89/a8/12/89a812fe246ffafd8fc0ee8c88512470.jpg');">
+
+    <div class="absolute inset-0 bg-black bg-opacity-80"></div>
+
+    <div class="relative z-10 max-w-6xl mx-auto">
+      <h2 class="text-3xl font-semibold mb-10 text-cyan-400 glow text-center">
+        Hobbies & Interests
+      </h2>
+
+      <div class="grid md:grid-cols-3 gap-6">
+
+        <div class="glass p-6 rounded-2xl hover:scale-105 transition">
+          <h3 class="text-xl font-bold mb-2">🎮 Gaming</h3>
+          <p class="text-gray-300">Exploring immersive worlds and deep stories. I enjoy immersive games and character-driven stories. Be it open-world games to visual novels.</p>
+        </div>
+
+        <div class="glass p-6 rounded-2xl hover:scale-105 transition">
+          <h3 class="text-xl font-bold mb-2">🎵 Music</h3>
+          <p class="text-gray-300">Every mood has its own soundtrack. Listening to music helps me in all sorts of situations depending on my mood. Sad? Music. Hyped? Music. Chilling? Music.</p>
+        </div>
+
+        <div class="glass p-6 rounded-2xl hover:scale-105 transition">
+          <h3 class="text-xl font-bold mb-2">✨ Future</h3>
+          <p class="text-gray-300">Building a life I’ll be proud of. I like thinking of and working towards my future goals. Myself, my own family, etc.</p>
+        </div>
+
+      </div>
+    </div>
+
+  </section>
+
+  <section id="goals"
+    class="relative py-20 px-6 bg-cover bg-center"
+    style="background-image: url('https://i.pinimg.com/1200x/9a/55/28/9a55287e38d7fb1c228ec03e68e9e7f4.jpg');">
+
+    <div class="absolute inset-0 bg-black bg-opacity-80"></div>
+
+    <div class="relative z-10 max-w-4xl mx-auto glass p-8 rounded-2xl">
+      <h2 class="text-3xl font-semibold mb-6 text-cyan-400 glow">Goals & Dreams</h2>
+
+      <ul class="list-disc list-inside text-gray-300 space-y-2">
+        <li>Build a happy and peaceful life</li>
+        <li>Travel across different worlds (and countries)</li>
+        <li>Be more productive and consistent in general</li>
+        <li>Achieve financial independence</li>
+      </ul>
+    </div>
+
+  </section>
+
+  <footer class="glass text-center py-6">
+    <p class="text-gray-400">© 2026 Bautista | Tailwind Activity UCOS 3-1</p>
+  </footer>
+
+</body>
+</html>
